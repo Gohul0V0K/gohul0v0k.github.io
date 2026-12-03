@@ -358,6 +358,37 @@ span.chip{background:var(--chip-bg);border:1.5px solid transparent}
       </div>
 
       <div class="projects">
+        <details class="project" id="p-fused" data-cats="analytics ml">
+          <summary><span class="p-row">
+            <span class="p-when">2026</span>
+            <span class="p-main"><span class="p-title">FUSED: Demand forecasting and inventory optimization</span><span class="p-sum">A website for a beverage startup that forecasts sales demand and recommends how much stock to hold.</span></span>
+            <span class="p-meta"><span class="p-k">Built with</span>Negative binomial model, Monte Carlo simulation, Newsvendor model</span>
+            <span class="p-toggle" aria-hidden="true"></span>
+          </span></summary>
+          <div class="p-body">
+            <div>
+              <p class="p-q">How much stock should a beverage startup keep to meet demand without running out?</p>
+              <p class="p-label">How it works</p>
+              <ol class="pipeline">
+                <li><b>Model demand</b><span>A negative binomial model describes how sales demand varies.</span></li>
+                <li><b>Simulate</b><span>8,000 Monte Carlo simulations generate the range of possible sales demand.</span></li>
+                <li><b>Optimize stock</b><span>The Newsvendor method sets stock levels for a chosen probability of avoiding stockouts.</span></li>
+                <li><b>Deliver</b><span>Built the startup's website with data science and AI-driven functionality.</span></li>
+              </ol>
+            </div>
+            <aside class="p-aside">
+              <dl class="p-facts">
+                <div><dt>For</dt><dd>A beverage startup</dd></div>
+                <div><dt>When</dt><dd>2026</dd></div>
+              </dl>
+              <div class="p-actions">
+                <a class="btn btn-small" data-code="p-fused" target="_blank" rel="noopener" hidden>View code</a>
+                <button class="btn btn-small" type="button" data-copy-link="p-fused">Copy link</button>
+              </div>
+            </aside>
+          </div>
+        </details>
+
         <details class="project" id="p-reid" data-cats="dl cv">
           <summary><span class="p-row">
             <span class="p-when">2026</span>
@@ -607,6 +638,7 @@ span.chip{background:var(--chip-bg);border:1.5px solid transparent}
               <li>Supported students in strengthening their programming fundamentals and applying Python to solve real-world problems.</li>
               <li>Encouraged independent learning, analytical thinking, and a structured approach to solving coding challenges.</li>
             </ul>
+            <p class="role-note">Skills: Python, problem solving</p>
           </div>
         </li>
         <li class="role" id="exp-excelerate" tabindex="-1">
@@ -873,6 +905,7 @@ span.chip{background:var(--chip-bg);border:1.5px solid transparent}
     github: '',   // e.g. 'https://github.com/your-username'
     resume: '',   // e.g. 'resume.pdf' after uploading the PDF next to this file
     code: {       // a repository (or dashboard) link for any project
+      'p-fused': '',
       'p-reid': '',
       'p-learners': '',
       'p-caption': '',
